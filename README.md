@@ -158,7 +158,7 @@ flowchart TD
     C --> E{Did it open?}
     E -->|Yes!| F[Do math in terminal.]
     E -->|No| G{Is your terminal tiny?}
-    G -->|Yes| H[Make it bigger or open on a different screen (for wayland users)]
+    G -->|Yes| H[Make it bigger or open on a different screen, for wayland users]
     H --> C
     G -->|No| I[Open an issue I will not respond to.]
     F --> J[press q]

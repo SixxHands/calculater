@@ -150,7 +150,7 @@ Use your imagination to think of a witty line that I'd put here I'm too busy fin
 
 ```mermaid
 flowchart TD
-    A[You want to do math (sort of)] --> B{What OS?}
+    A[You want to do math, sort of] --> B{What OS?}
     B -->|Linux| C[python3 calcmain.py]
     B -->|Mac| C
     B -->|Windows| D[pip install windows-curses]
